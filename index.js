@@ -2,7 +2,9 @@ let menuBtn = document.getElementById("menuBtn");
 let sidebar = document.getElementById("sidebar");
 let closeBtn = document.getElementById("closeBtn");
 let overlay = document.getElementById("overlay");
-let bodyy = document.getElementById("bodyy");
+
+
+
 
 menuBtn.addEventListener("click", () => {
     sidebar.classList.add("active");
@@ -17,8 +19,12 @@ function closeSidebar() {
     overlay.classList.remove("active");
 };
 
-bodyy.addEventListener("click", ()=>{
-    // sidebar.classList.remove("active");
-    // overlay.classList.remove("active");
-    console.log("hello");
+let btn = document.getElementById("dv");
+btn.addEventListener("click", ()=>{
+    // console.log("helloworld");
+    sidebar.classList.remove("active");
+
+
 });
+
+
